@@ -1,4 +1,4 @@
-# frostgptrulebook
+#  FROSTGPT™ Official Rulebook ❄️ (Description)
 The official FROSTGPT™ Rulebook — documenting our origin story, founder, team, technology, development history, rules, policies, and acknowledgments.
 # FROSTGPT™ Official Rulebook ❄️
 
