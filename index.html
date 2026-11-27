@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="The official FROSTGPT™ Rulebook: our story, people, technology, project principles, and development journey.">
+  <title>FROSTGPT™ Official Rulebook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="FROSTGPT Rulebook home"><span class="brand-mark">❄</span><span>FROSTGPT<span class="tm">™</span><small>OFFICIAL RULEBOOK</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#story">Our Story</a><a href="#team">Founder & Team</a><a href="#technology">Technology</a><a href="#principles">Principles</a><a href="#timeline">Timeline</a>
+      <a class="nav-cta" href="#credits">Credits <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> THE OFFICIAL PROJECT HANDBOOK</div>
+        <h1>The story behind<br><span>FROSTGPT™.</span></h1>
+        <p class="hero-lede">A public guide to the ideas, people, experiments, and principles behind an independent AI project.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#story">Explore the handbook <span>↓</span></a><a class="button button-quiet" href="#principles">Read our principles</a></div>
+        <p class="hero-note">Your AI. Your Ideas. Your Future.</p>
+      </div>
+      <div class="hero-art" aria-label="Decorative icy FROSTGPT emblem">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="emblem"><span>❄</span></div>
+        <div class="floating-chip chip-top">INDEPENDENT PROJECT</div><div class="floating-chip chip-bottom">BUILT WITH CURIOSITY</div>
+      </div>
+    </section>
+
+    <section class="quick-facts section-wrap" aria-label="Project overview">
+      <div><span class="fact-label">PROJECT</span><strong>FROSTGPT™</strong></div>
+      <div><span class="fact-label">FOUNDER</span><strong>FrOsT</strong></div>
+      <div><span class="fact-label">HANDBOOK</span><strong>Public documentation</strong></div>
+      <div><span class="fact-label">STATUS</span><strong><i class="status-dot"></i> In development</strong></div>
+    </section>
+
+    <section class="content-section section-wrap" id="story">
+      <div class="section-heading"><span class="section-index">01 / THE BEGINNING</span><h2>Every big idea<br><span>starts somewhere.</span></h2></div>
+      <div class="story-grid">
+        <article class="glass-card story-main"><div class="card-icon">✦</div><h3>From a creative experiment to an AI project</h3><p>FROSTGPT™ grew out of a Roblox project called <strong>ArtCanvasAI</strong>. What began as an exploration of creative tools inspired a much bigger ambition: to build an independent AI experience and learn how its pieces work, from the interface to the server and model experiments.</p><p>The project has continued to evolve through hands-on building, testing, mistakes, fixes, and new ideas. This handbook records that journey honestly—including what is working, what is experimental, and what still needs work.</p></article>
+        <aside class="quote-card"><span class="quote-mark">“</span><blockquote>Never be afraid of something you never did.</blockquote><span class="quote-caption">A project mindset</span></aside>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="team">
+      <div class="section-heading"><span class="section-index">02 / THE PEOPLE</span><h2>Made by people<br><span>who keep learning.</span></h2><p class="section-intro">A clear record of project roles, without inventing names or claiming contributors who have not been confirmed.</p></div>
+      <div class="people-grid">
+        <article class="person-card featured-person"><div class="avatar">❄</div><div><span class="person-role">FOUNDER & PROJECT OWNER</span><h3>FrOsT</h3><p>Started FROSTGPT™ and leads its direction, product ideas, and development.</p></div><span class="person-badge">FOUNDER</span></article>
+        <article class="person-card"><div class="avatar avatar-muted">✧</div><div><span class="person-role">AI DEVELOPMENT ASSISTANCE</span><h3>OpenAI tools</h3><p>Used as development assistance for brainstorming, coding support, explanations, and troubleshooting. Not the owner of FROSTGPT™.</p></div></article>
+        <article class="person-card"><div class="avatar avatar-muted">＋</div><div><span class="person-role">ADDITIONAL CONTRIBUTORS</span><h3>To be documented</h3><p>Additional team members and their roles will be listed here when they are confirmed by the project owner.</p></div></article>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="technology">
+      <div class="section-heading"><span class="section-index">03 / THE BUILD</span><h2>More than a chat box.</h2><p class="section-intro">FROSTGPT™ is a developing web AI project with a frontend, server-side services, and ongoing model research.</p></div>
+      <div class="tech-grid">
+        <article class="tech-card"><span class="tech-number">01</span><div class="tech-icon">▤</div><h3>Web experience</h3><p>The website brings together conversations, settings, creative tools, and the user interface.</p><span class="tech-tag">FRONTEND</span></article>
+        <article class="tech-card"><span class="tech-number">02</span><div class="tech-icon">⌘</div><h3>Server & API</h3><p>Backend services handle requests and provide the connection between the web experience and AI functionality.</p><span class="tech-tag">INFRASTRUCTURE</span></article>
+        <article class="tech-card"><span class="tech-number">03</span><div class="tech-icon">◈</div><h3>Model experiments</h3><p>Original model architecture and training experiments are underway. Early prototypes are research work—not a finished, broadly capable model.</p><span class="tech-tag">RESEARCH & DEVELOPMENT</span></article>
+      </div>
+      <div class="honesty-note"><span>ⓘ</span><p><strong>Development transparency:</strong> Features and capabilities can change. Experimental work is identified as experimental; this handbook does not promise that planned features are already available.</p></div>
+    </section>
+
+    <section class="content-section section-wrap" id="principles">
+      <div class="section-heading"><span class="section-index">04 / PROJECT PRINCIPLES</span><h2>How we want<br><span>to build.</span></h2></div>
+      <div class="principle-list">
+        <article><span class="principle-symbol">01</span><div><h3>Be honest about capabilities</h3><p>Describe what the project can do today, distinguish prototypes from released features, and correct inaccurate claims.</p></div></article>
+        <article><span class="principle-symbol">02</span><div><h3>Respect people and privacy</h3><p>Protect credentials and personal information. Treat users respectfully and avoid publishing private information without permission.</p></div></article>
+        <article><span class="principle-symbol">03</span><div><h3>Build responsibly</h3><p>Test changes, consider security and reliability, and avoid presenting unverified systems as production-ready.</p></div></article>
+        <article><span class="principle-symbol">04</span><div><h3>Keep learning</h3><p>Document lessons, acknowledge help, learn from bugs, and improve the project step by step.</p></div></article>
+      </div>
+      <p class="policy-disclaimer">These are the project's published development principles. They are not a substitute for the terms, privacy notices, or safety policies that may apply to individual FROSTGPT™ services.</p>
+    </section>
+
+    <section class="content-section section-wrap" id="timeline">
+      <div class="section-heading"><span class="section-index">05 / THE JOURNEY</span><h2>A work in progress.<br><span>A story in motion.</span></h2><p class="section-intro">A high-level timeline. More milestones can be added as dates and details are verified.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-pin"></span><div class="timeline-label">THE EARLY IDEA</div><h3>ArtCanvasAI</h3><p>A Roblox creative project helps spark the idea that eventually grows into FROSTGPT™.</p></article>
+        <article class="timeline-item"><span class="timeline-pin"></span><div class="timeline-label">THE WEB PROJECT</div><h3>Building the FROSTGPT experience</h3><p>The project expands into a web-based AI workspace, with interface design, chat features, settings, and connected services.</p></article>
+        <article class="timeline-item"><span class="timeline-pin"></span><div class="timeline-label">SERVER EXPERIMENTS</div><h3>Developing the backend</h3><p>Server and API work begins to support the project and explore independent online AI infrastructure.</p></article>
+        <article class="timeline-item"><span class="timeline-pin"></span><div class="timeline-label">MODEL RESEARCH</div><h3>Early FROSTGPT model experiments</h3><p>Tokenizer, architecture, and training experiments begin. The model remains under development.</p></article>
+        <article class="timeline-item"><span class="timeline-pin"></span><div class="timeline-label">CURRENT CHAPTER</div><h3>Documenting the project</h3><p>This public handbook is created to explain the project's history, principles, technology, and future direction.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="credits">
+      <div class="credits-panel"><div class="credits-snow">❄</div><span class="section-index">06 / ACKNOWLEDGMENTS</span><h2>Good work is built<br><span>with help.</span></h2><p>FROSTGPT™ is an independent project created and led by FrOsT. OpenAI tools have assisted with parts of the development process, including coding support, brainstorming, and explanations. That assistance does not make OpenAI the owner or creator of the FROSTGPT™ project.</p><p>Thanks to everyone who has encouraged the project, tested ideas, shared feedback, or helped along the way. Additional credits will be added as contributors and permissions are confirmed.</p><div class="credits-signature">FROSTGPT™ <span>·</span> Your AI. Your Ideas. Your Future.</div></div>
+    </section>
+
+    <section class="future-strip section-wrap"><div><span class="section-index">THE NEXT CHAPTER</span><h2>Still learning.<br><span>Still building.</span></h2></div><p>FROSTGPT™ will keep evolving. This handbook will evolve with it—documenting meaningful updates while keeping the difference between today's reality and tomorrow's goals clear.</p></section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="#top">❄ FROSTGPT™</a><span>Official Rulebook · Independent project documentation</span><a href="#top" class="back-top">Back to top ↑</a><small>© <span id="year"></span> FROSTGPT™. All rights reserved.</small></footer>
+</body>
+</html>
