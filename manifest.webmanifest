@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "FROSTGPT™ Official Rulebook",
+  "short_name": "FROST Rulebook",
+  "description": "The official handbook for the independent FROSTGPT™ project.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#061222",
+  "theme_color": "#071426",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
