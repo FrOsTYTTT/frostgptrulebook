@@ -30,3 +30,97 @@ html::-webkit-scrollbar-track {
 .ai-return-link:hover{transform:translateY(-2px);box-shadow:0 8px 24px #3da9ed33}
 .ai-return-link:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
 @media(max-width:650px){.ai-return-link{margin-right:4px}}
+
+
+/* FROSTGPT-style animated intro for the Rulebook homepage. */
+.rulebook-intro{
+  --rulebook-intro-logo-size:clamp(58px,12vw,86px);
+  --rulebook-intro-logo-half:clamp(29px,6vw,43px);
+  --rulebook-intro-gap:clamp(10px,2.4vw,19px);
+  position:fixed;
+  inset:0;
+  z-index:20000;
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(39,119,203,.22),transparent 48%),
+    radial-gradient(ellipse at 50% 0%,#183452 0%,transparent 58%),
+    #101722;
+  opacity:1;
+  animation:rulebook-intro-exit .45s ease 6.05s forwards;
+}
+.rulebook-intro-stage{position:relative;width:100%;height:100%}
+.rulebook-intro-logo{
+  position:absolute;
+  top:50%;
+  left:50%;
+  display:block;
+  width:var(--rulebook-intro-logo-size);
+  height:var(--rulebook-intro-logo-size);
+  object-fit:contain;
+  opacity:0;
+  filter:drop-shadow(0 0 25px rgba(70,153,255,.42)) blur(7px);
+  transform:translate(-50%,calc(-50% + 68vh)) scale(.72) rotate(-8deg);
+  animation:rulebook-intro-logo-in 1.35s cubic-bezier(.2,.8,.2,1) .1s forwards;
+}
+.rulebook-intro-word{
+  position:absolute;
+  top:50%;
+  color:#f4f8ff;
+  font-size:clamp(28px,7.2vw,46px);
+  font-weight:800;
+  line-height:1;
+  letter-spacing:-.055em;
+  white-space:nowrap;
+  text-shadow:0 4px 24px rgba(77,155,255,.25);
+  opacity:0;
+}
+.rulebook-intro-word-left{
+  right:calc(50% + var(--rulebook-intro-logo-half) + var(--rulebook-intro-gap));
+  transform:translate(54px,-50%);
+  animation:rulebook-intro-left-in 1.05s cubic-bezier(.18,.82,.22,1) 1.55s forwards;
+}
+.rulebook-intro-word-right{
+  left:calc(50% + var(--rulebook-intro-logo-half) + var(--rulebook-intro-gap));
+  color:#8fc5ff;
+  transform:translate(-54px,-50%);
+  animation:rulebook-intro-right-in 1.05s cubic-bezier(.18,.82,.22,1) 2.75s forwards;
+}
+.rulebook-intro-caption{
+  position:absolute;
+  top:calc(50% + clamp(43px,6vw,58px));
+  left:50%;
+  color:#dceeff;
+  font-size:clamp(12px,2.5vw,15px);
+  font-weight:700;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  white-space:nowrap;
+  text-shadow:0 0 20px rgba(70,153,255,.35);
+  opacity:0;
+  transform:translate(-50%,12px);
+  animation:rulebook-intro-caption-in .75s cubic-bezier(.2,.8,.2,1) 4.05s forwards;
+}
+@keyframes rulebook-intro-logo-in{
+  0%{opacity:0;filter:drop-shadow(0 0 25px rgba(70,153,255,.42)) blur(7px);transform:translate(-50%,calc(-50% + 68vh)) scale(.72) rotate(-8deg)}
+  70%{opacity:1;filter:drop-shadow(0 0 29px rgba(70,153,255,.52)) blur(0);transform:translate(-50%,calc(-50% - 2vh)) scale(1.07) rotate(2deg)}
+  100%{opacity:1;filter:drop-shadow(0 0 22px rgba(70,153,255,.38)) blur(0);transform:translate(-50%,-50%) scale(1) rotate(0)}
+}
+@keyframes rulebook-intro-left-in{
+  from{opacity:0;transform:translate(54px,-50%);filter:blur(5px)}
+  to{opacity:1;transform:translate(0,-50%);filter:blur(0)}
+}
+@keyframes rulebook-intro-right-in{
+  from{opacity:0;transform:translate(-54px,-50%);filter:blur(5px)}
+  to{opacity:1;transform:translate(0,-50%);filter:blur(0)}
+}
+@keyframes rulebook-intro-caption-in{
+  from{opacity:0;transform:translate(-50%,12px);filter:blur(4px)}
+  to{opacity:1;transform:translate(-50%,0);filter:blur(0)}
+}
+@keyframes rulebook-intro-exit{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){
+  .rulebook-intro{animation:none;opacity:0;visibility:hidden}
+  .rulebook-intro-logo,.rulebook-intro-word,.rulebook-intro-caption{animation:none}
+}
