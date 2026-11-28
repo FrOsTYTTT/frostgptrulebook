@@ -256,3 +256,10 @@ html,body,body * ,body *::before,body *::after{
   .rules-list{font-size:13px;padding-left:19px}
   .rules-reminder{padding:19px;gap:13px}
 }
+
+
+/* Reuse the official FROSTAI icon instead of the placeholder snowflake. */
+.brand-mark{display:block;width:34px;height:34px;object-fit:contain;font-size:0;filter:drop-shadow(0 0 12px #52bfff)}
+.emblem img{display:block;width:66%;height:66%;object-fit:contain;filter:drop-shadow(0 0 25px #fff) drop-shadow(0 0 55px #7ad2ff)}
+.footer-brand{display:inline-flex;align-items:center;gap:8px}
+.footer-brand-icon{width:22px;height:22px;object-fit:contain}
