@@ -2,3 +2,19 @@
 @media(max-width:850px){.main-nav{gap:15px;font-size:11px}.hero{min-height:520px}.hero-art{transform:scale(.85)}.quick-facts>div{padding:17px}.people-grid{grid-template-columns:1fr}.featured-person{grid-column:auto}.tech-grid{grid-template-columns:1fr}.tech-card{min-height:0}.content-section{margin-bottom:90px}}
 @media(max-width:650px){.site-header{height:70px}.menu-toggle{display:flex;flex-direction:column;gap:5px;padding:10px;cursor:pointer}.menu-toggle span{width:22px;height:2px;background:#d7efff;border-radius:2px}.main-nav{display:none;position:absolute;top:69px;left:0;right:0;padding:20px 6%;background:#08192b;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav a{padding:12px 0}.main-nav .nav-cta{margin-top:8px;text-align:center;padding:10px}.hero{grid-template-columns:1fr;padding-top:70px;gap:5px}.hero h1{font-size:51px}.hero-lede{font-size:15px}.hero-art{height:300px;transform:scale(.8);margin-top:-10px}.chip-top{right:0}.chip-bottom{left:0}.quick-facts{grid-template-columns:1fr 1fr;margin-bottom:80px}.quick-facts>div:nth-child(2){border-right:0}.quick-facts>div:nth-child(-n+2){border-bottom:1px solid var(--line)}.section-heading h2{font-size:40px}.story-grid{grid-template-columns:1fr}.story-main,.quote-card{padding:25px}.people-grid{grid-template-columns:1fr}.person-card{padding:19px;gap:13px}.person-badge{position:absolute;right:15px;top:15px;font-size:8px}.featured-person{padding-top:55px}.principle-list article{grid-template-columns:45px 1fr;gap:10px}.credits-panel{padding:30px 24px}.credits-snow{right:8px;font-size:120px}.future-strip{display:block;padding-bottom:55px}.future-strip p{margin-top:22px}.site-footer{gap:12px}.site-footer>span{width:100%}.back-top{margin-left:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Invisible scrollbar; page scrolling remains enabled. */
+html {
+  scrollbar-color: transparent transparent;
+}
+
+html::-webkit-scrollbar {
+  opacity: 0;
+  background: transparent;
+}
+
+html::-webkit-scrollbar-thumb,
+html::-webkit-scrollbar-track {
+  background: transparent;
+}
