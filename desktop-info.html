@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Important information about the FROSTGPT™ Windows desktop app, sign-in, features, updates, and limitations.">
+  <title>Desktop Info | FROSTGPT™ Official Rulebook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="FROSTGPT Rulebook home"><img class="brand-mark" src="https://www.frostai.fs.kg/icon.svg" alt=""><span>FROSTGPT<span class="tm">™</span><small>OFFICIAL RULEBOOK</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="our-story.html">Our Story</a><a href="team.html">Founder & Team</a><a href="technology.html">Technology</a><a href="principles.html">Principles</a><a href="rules.html">Rules</a><a href="desktop-info.html" aria-current="page">Desktop Info</a><a href="timeline.html">Timeline</a>
+      <a class="nav-cta" href="credits.html">Credits <span>↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <div class="page-top section-wrap"><a href="index.html" class="back-top">← Rulebook home</a></div>
+    <section class="content-section section-wrap page-content" id="desktop-info">
+      <div class="section-heading">
+        <span class="section-index">08 / WINDOWS DESKTOP APP</span>
+        <h2>FROSTGPT™<br><span>on Windows.</span></h2>
+        <p class="section-intro">Important information about the desktop app, how it connects to FROSTGPT™, and what to keep in mind while using it.</p>
+      </div>
+      <div class="rules-group">
+        <div class="rules-group-heading"><span class="rules-number">01</span><div><h3>What the desktop app is</h3><p>A Windows application for accessing FROSTGPT™.</p></div></div>
+        <ul class="rules-list">
+          <li>The Windows app is built with Electron and opens the FROSTGPT™ web experience in a desktop window.</li>
+          <li>It uses the online FROSTGPT™ service; it is not a separate offline AI model.</li>
+          <li>Many interface and service updates are delivered through the website.</li>
+        </ul>
+      </div>
+      <div class="rules-group">
+        <div class="rules-group-heading"><span class="rules-number">02</span><div><h3>Sign-in and accounts</h3><p>Authentication can behave differently in a desktop environment.</p></div></div>
+        <ul class="rules-list">
+          <li>Google sign-in may open your computer's default browser and return to the desktop app after authentication.</li>
+          <li>Other sign-in providers may have different compatibility requirements. Do not assume a provider works until it has been tested in the installed app.</li>
+          <li>Never share passwords, one-time verification codes, API keys, or OAuth client secrets.</li>
+          <li>If sign-in does not return to the app, use the official FROSTGPT™ website in a supported browser as a temporary alternative.</li>
+        </ul>
+      </div>
+      <div class="rules-group">
+        <div class="rules-group-heading"><span class="rules-number">03</span><div><h3>Features and connectivity</h3><p>The app depends on the online service and your connection.</p></div></div>
+        <ul class="rules-list">
+          <li>Website features may also work in the desktop app, but desktop compatibility must be checked separately.</li>
+          <li>Internet access is required for the online AI service and hosted features.</li>
+          <li>Some links, authentication windows, downloads, or browser-based features may open outside the desktop window.</li>
+          <li>Service outages, browser changes, provider policies, or network problems can affect availability.</li>
+        </ul>
+      </div>
+      <div class="rules-group">
+        <div class="rules-group-heading"><span class="rules-number">04</span><div><h3>Updates and troubleshooting</h3><p>Use official releases and report problems without sharing secrets.</p></div></div>
+        <ul class="rules-list">
+          <li>Install updates only from official FROSTGPT™ distribution channels.</li>
+          <li>When reporting a problem, include the app version, affected feature, and error message—but never passwords, private tokens, or account secrets.</li>
+          <li>If a feature does not work in the desktop app, try the official website as a temporary alternative.</li>
+          <li>Reinstalling the app may not resolve an online service or account configuration issue.</li>
+        </ul>
+      </div>
+      <div class="rules-reminder">
+        <span class="rules-reminder-icon">❄</span>
+        <div><h3>Important distinction</h3><p>The desktop app is a separate way to access FROSTGPT™. Desktop-specific behavior, including sign-in and external links, needs its own testing and may differ from the website.</p></div>
+      </div>
+      <div class="honesty-note desktop-disclaimer">
+        <span>ⓘ</span>
+        <p><strong>Disclaimer:</strong> This is only the desktop app. We can't verify that everything works here. Some features may behave differently or may not be available.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html"><img class="footer-brand-icon" src="https://www.frostai.fs.kg/icon.svg" alt=""> FROSTGPT™</a><span>Official Rulebook · Independent project documentation</span><a class="ai-return-link" href="https://www.frostgptai.pages.dev/" target="_blank" rel="noopener noreferrer">Open FROSTGPT™ ↗</a><a href="index.html" class="back-top">Home ↑</a><small>© <span id="year"></span> FROSTGPT™. All rights reserved.</small></footer>
+</body>
+</html>
