@@ -1,4 +1,4 @@
-const CACHE_NAME = "frost-rulebook-v1";
+const CACHE_NAME = "frost-rulebook-v2";
 const APP_SHELL = [
   "/",
   "/index.html",
@@ -8,6 +8,7 @@ const APP_SHELL = [
   "/principles.html",
   "/timeline.html",
   "/credits.html",
+  "/rules.html",
   "/styles.css",
   "/script.js",
   "/manifest.webmanifest",
