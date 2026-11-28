@@ -132,3 +132,23 @@ html::-webkit-scrollbar-track {
 html,body,body * ,body *::before,body *::after{
   font-family:"Fredoka",sans-serif!important;
 }
+
+
+/* Native install action for supported browsers. */
+.pwa-install-button{
+  appearance:none;
+  border:1px solid #3679a8;
+  border-radius:30px;
+  padding:9px 15px;
+  background:linear-gradient(110deg,#9ce0ff,#58b9f2);
+  color:#06182a;
+  font:600 12px "Fredoka",sans-serif;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:transform .2s,box-shadow .2s;
+}
+.pwa-install-button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 24px #3da9ed33;
+}
+.pwa-install-button[hidden]{display:none}
